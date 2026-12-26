@@ -8,7 +8,13 @@
 |---|---|---|
 | ![คาตานะ](public/covers/katana-l.webp) | ![ปืน Hornet](public/covers/pistol-l.webp) | ![F-35](public/covers/f35-l.webp) |
 
-## เปิดดู / Run it
+## เล่นสด / Play it
+
+**https://addddcf730-oss.github.io/dotta-demo/**
+
+ใช้ Chrome หรือ Edge ที่เปิด WebGPU ได้ / *Needs a browser with WebGPU.*
+
+## รันเอง / Run it yourself
 
 ต้องมี [Node](https://nodejs.org) 20.19 ขึ้นไป และ Chrome หรือ Edge ที่เปิด WebGPU ได้
 
